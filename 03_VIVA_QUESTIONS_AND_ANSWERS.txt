@@ -1,0 +1,1074 @@
+═══════════════════════════════════════════════════════════════════════════════
+                         VIVA QUESTIONS & ANSWERS
+                           COMPLETE PROJECT
+                      KHWOPA ENGINEERING COLLEGE
+═══════════════════════════════════════════════════════════════════════════════
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│              SECTION 1: FOUNDATION & FOOTING QUESTIONS                       │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q1: What is the bearing capacity of soil in your project and why is it 
+    important?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+The bearing capacity is 200 kN/m².
+
+This tells us how much weight the soil can safely support. If we put more weight 
+than this, the building will sink into the ground. This is why we calculate 
+footing depth and size based on bearing capacity.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q2: Why did you choose Mat Foundation and Isolated Footing? What's the 
+    difference?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+We used BOTH because different areas have different soil conditions.
+
+▓ MAT FOUNDATION:
+  - Used where soil is WEAK
+  - Spreads weight over a LARGE AREA
+  - Used in our project for areas with poor soil
+
+▓ ISOLATED FOOTING:
+  - Used where soil is STRONGER
+  - Separate footing under each column
+  - More economical than mat foundation
+  - Used in our project for areas with better soil
+
+By using both, we optimize cost and safety.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q3: What is the depth of your mat foundation and why?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+Depth is 675mm and 800mm depending on location.
+
+WHY this depth?
+
+  ✓ Goes below the weak top layer of soil
+  ✓ Transfers load to STRONGER soil layers below
+  ✓ Calculated using SHEAR STRESS criteria
+  ✓ Deep enough to be protected from weather effects
+  ✓ NBC code requirements for earthquake-prone areas
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q4: What reinforcement did you provide in the footing?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌────────────────────────────────────────────┐
+│ Steel bars:    Fe500 (high strength)      │
+├────────────────────────────────────────────┤
+│ Spacing:       125mm to 200mm c/c         │
+│                (both directions)          │
+├────────────────────────────────────────────┤
+│ Position:      Top and Bottom layers      │
+├────────────────────────────────────────────┤
+│ Cover:         20mm minimum               │
+│                (to protect steel)         │
+└────────────────────────────────────────────┘
+
+This reinforcement prevents:
+  - Bending cracks in the footing
+  - Shear failure
+  - Temperature cracks
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q5: What is shear stress in footing and how did you check it?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+SHEAR STRESS is the force that tries to CUT or SLICE the footing.
+
+HOW WE CHECKED:
+
+  1. Calculated the shear force at critical sections
+  2. Divided by footing cross-sectional area
+  3. Compared with allowable shear stress limit
+  
+RESULT: Our calculated value (0.06054 MPa) is LESS than allowed limit ✓
+
+This means the footing will NOT fail due to shear.
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    SECTION 2: SHEAR WALL QUESTIONS                          │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q6: Why are shear walls necessary in earthquake-prone areas like Nepal?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+Because:
+
+  ⚡ Earthquakes create STRONG SIDE-TO-SIDE FORCES on buildings
+  
+  ⚡ Shear walls RESIST these LATERAL (sideways) FORCES
+  
+  ⚡ They prevent the building from COLLAPSING during earthquakes
+  
+  ⚡ Nepal has HIGH SEISMIC ACTIVITY, so they are COMPULSORY
+  
+  ⚡ NBC 105:2020 requires shear walls for buildings in seismic zones
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q7: What are the dimensions of your shear walls?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌──────────────────────────────────────────────────────────┐
+│                 SHEAR WALL 1 (L1 - L3)                  │
+├──────────────────────────────────────────────────────────┤
+│  Length:        2390 mm                                  │
+│  Height:        1890 mm                                  │
+│  Thickness:     300 mm                                   │
+│  Concrete:      M25                                      │
+└──────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────┐
+│                 SHEAR WALL 2 (L4 - L6)                  │
+├──────────────────────────────────────────────────────────┤
+│  Length:        3073 mm                                  │
+│  Height:        2458 mm                                  │
+│  Thickness:     300 mm                                   │
+│  Concrete:      M25                                      │
+└──────────────────────────────────────────────────────────┘
+
+Same thickness and concrete grade for consistency and easier construction.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q8: How is reinforcement arranged in shear walls?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌──────────────────────────────────────────────────────────┐
+│          SHEAR WALL REINFORCEMENT PATTERN               │
+├──────────────────────────────────────────────────────────┤
+│ Horizontal Bars:                                         │
+│   • Diameter:    12 mm                                   │
+│   • Spacing:     300 mm c/c                              │
+│   • Purpose:     Resist vertical cracks                  │
+│                                                          │
+│ Vertical Bars:                                           │
+│   • Diameter:    16 mm                                   │
+│   • Spacing:     150 mm c/c ← CLOSER spacing            │
+│   • Purpose:     Resist horizontal (earthquake) forces  │
+│                                                          │
+│ Arrangement:     2 CURTAINS (2 layers)                   │
+│   • Ensures strength in both directions                  │
+└──────────────────────────────────────────────────────────┘
+
+WHY VERTICAL BARS ARE CLOSER (150mm)?
+
+  Because earthquakes push HORIZONTALLY, so we need MORE vertical bars to 
+  resist these lateral forces. Closer spacing = more strength against 
+  earthquake shaking.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q9: How does the shear wall connect to the footing?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+CONNECTION SEQUENCE:
+
+    SHEAR WALL (above ground)
+           ↓ ↓ ↓ (loads & forces)
+    ══════════════════════════════
+    JUNCTION POINT (connection)
+    ══════════════════════════════
+           ↓ ↓ ↓
+    FOOTING (in ground)
+           ↓ ↓ ↓
+    SOIL (below)
+
+HOW IT WORKS:
+
+  ✓ Shear wall is built ON TOP of the footing
+  
+  ✓ All forces from the shear wall travel DOWN through the footing
+  
+  ✓ The footing then spreads these forces SAFELY into the soil
+  
+  ✓ This connection makes the system work as ONE INTEGRATED UNIT
+  
+  ✓ The two work together for earthquake safety
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q10: What is the concrete grade used in shear walls and why?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+M25 concrete is used.
+
+WHY M25?
+
+  ✓ Provides good compressive strength (25 MPa)
+  
+  ✓ Economical and commonly available in Nepal
+  
+  ✓ Suitable for earthquake-resistant structures
+  
+  ✓ Lasts long and is durable
+  
+  ✓ Recommended by NBC 105:2020 for RCC structures
+  
+  ✓ Not too expensive, not too weak - BALANCE ✓
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                   SECTION 3: BUILDING SYSTEM QUESTIONS                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q11: What structural system did you use and why?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+We used DUAL SYSTEM (RC Shear Wall system).
+
+WHAT IS DUAL SYSTEM?
+
+  It's a COMBINATION of:
+  
+  1. FRAMES (beams & columns) → Carry normal vertical loads
+  
+  2. SHEAR WALLS → Carry earthquake (lateral) forces
+
+HOW IT WORKS:
+
+    Normal loads (gravity)
+           ↓
+         FRAMES
+           ↓
+         Vertical
+    
+    Earthquake forces (horizontal)
+           ↓
+      SHEAR WALLS
+           ↓
+         Lateral
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q12: Why is a dual system better than just frames?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌─────────────────────────────────────────────────────────┐
+│        COMPARISON: FRAMES ONLY vs DUAL SYSTEM          │
+├─────────────────────────────────────────────────────────┤
+│ FRAMES ONLY (not good):                                │
+│   ✗ Cannot resist strong earthquakes                   │
+│   ✗ Building will sway and collapse                    │
+│   ✗ Not safe for Nepal                                 │
+│                                                         │
+│ DUAL SYSTEM (GOOD):                                     │
+│   ✓ Frames carry normal loads                          │
+│   ✓ Shear walls add strength against earthquakes       │
+│   ✓ Building is flexible (can move) AND strong         │
+│   ✓ Recommended by NBC 105:2020                        │
+│   ✓ Best for earthquake-prone Nepal                    │
+└─────────────────────────────────────────────────────────┘
+
+BOTTOM LINE: Dual system = Safety + Flexibility ✓
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q13: What is the total height of your building and how many floors?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌────────────────────────────────────┐
+│ Ground Floor              (GF)     │
+│ Floor 1                            │
+│ Floor 2                            │
+│ Floor 3                            │
+│ Floor 4                            │
+│ Floor 5                            │
+│ Roof Level               (R)       │
+├────────────────────────────────────┤
+│ Total Floors:            6 + Roof │
+│ Total Height:            26.416 m  │
+│ Average Floor Height:    ~4.4 m    │
+└────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q14: Why is it a hotel building and how does this affect the design?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+HOTEL BUILDING REQUIREMENTS:
+
+  • Large COLUMN-FREE SPACES for rooms and hallways
+  • HEAVIER LOADS (more people, furniture, equipment)
+  • HIGHER LIVE LOADS (NBC specifies higher for hotels)
+  • BETTER SAFETY REQUIREMENTS
+
+HOW THIS AFFECTS OUR DESIGN:
+
+  ✓ Larger beams needed (more span to cover)
+  ✓ Stronger columns needed (heavier loads)
+  ✓ More shear walls needed (for lateral strength)
+  ✓ Thicker slabs might be needed
+  ✓ Stricter earthquake resistance requirements
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│            SECTION 4: ANALYSIS & DESIGN CHECKS QUESTIONS                    │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q15: What is eccentricity and why is it checked?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+ECCENTRICITY means the building's weight is NOT at the CENTER.
+
+WHY CHECK?
+
+  If weight is OFF-CENTER, the building will TWIST during earthquakes, causing:
+  • Stress concentration
+  • Uneven settlement
+  • Possible collapse
+
+OUR RESULTS:
+
+  X-direction:  7.14%  ✓ (Less than 10% - ACCEPTABLE)
+  Y-direction:  3.2%   ✓ (Less than 10% - ACCEPTABLE)
+
+CONCLUSION: Our building has GOOD weight distribution ✓
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q16: What is vertical irregularity check?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+This checks if the building's MASS is EVENLY DISTRIBUTED vertically (from floor 
+to floor).
+
+WHY CHECK?
+
+  If MASS SUDDENLY CHANGES between floors, it creates WEAK POINTS, which can 
+  lead to:
+  • Collapse of weak floor
+  • Unequal load transfer
+  • Failure during earthquakes
+
+OUR CHECK: ✓ No sudden mass changes detected
+
+RESULT: Regular mass distribution = SAFE ✓
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q17: What is displacement and drift check and why is it important?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌─────────────────────────────────────────────────────────┐
+│ DISPLACEMENT:                                           │
+│   Total horizontal movement of building during quake   │
+│                                                         │
+│ DRIFT:                                                  │
+│   Relative movement BETWEEN FLOORS                     │
+└─────────────────────────────────────────────────────────┘
+
+WHY CHECK?
+
+  If drift is too large:
+  • Doors and windows jam
+  • Cracks appear in walls
+  • Building can collapse
+
+OUR RESULTS:
+
+  ✓ Displacement: Within limits ✓
+  ✓ Drift: < 0.02 (2% limit) ✓
+
+CONCLUSION: Building will not suffer excessive movement ✓
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q18: What is base shear and how did you calculate it?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+BASE SHEAR = Total horizontal force at the base during earthquake
+
+HOW WE CALCULATED:
+
+  METHOD 1: Manual (Seismic Coefficient Method)
+  Result: 2921.668 kN
+  
+  METHOD 2: ETABS Software (Automated)
+  Result: 2846.22 kN
+
+COMPARISON: Results are VERY CLOSE ✓
+
+This gives us CONFIDENCE that our design is CORRECT!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q19: What load combinations did you use?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌────────────────────────────────────────────────────────┐
+│  Load Combination 1:   1.2 DL + 1.5 LL               │
+│  (Dead Load + Live Load)                             │
+│                                                        │
+│  Load Combination 2:   1.0 DL + 1.0 EQ               │
+│  (Dead Load + Earthquake Load)                       │
+└────────────────────────────────────────────────────────┘
+
+WHY MULTIPLY?
+
+  Safety factor - We increase loads to design for worst-case scenarios
+
+WHICH IS CRITICAL?
+
+  We design for the MOST CRITICAL (gives largest forces)
+
+This ensures the building is safe in ALL conditions ✓
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                   SECTION 5: SLAB & BEAM QUESTIONS                          │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q20: What type of slab did you design and why?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+TWO-WAY SLAB (supported on 4 sides)
+
+WHY TWO-WAY?
+
+  ✓ Better load distribution in both directions
+  ✓ More economical than one-way slab
+  ✓ Better for roughly square rooms (like hotel rooms)
+  ✓ Requires less concrete volume
+  ✓ Spans shorter distances
+
+SPECIFICATIONS:
+
+  • Panel type: Two Edge Discontinuous
+  • Span: 3023 mm
+  • Effective length: 5511.8 mm
+  • Total depth: 125 mm
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q21: What are the slab reinforcement details?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌─────────────────────────────────────────────────────┐
+│ Main bars:       8mm @ 150mm c/c (both directions) │
+│ Clear cover:     20mm (for protection)             │
+│ Total depth:     125mm                             │
+│ Concrete grade:  M25                               │
+│ Steel grade:     Fe500                             │
+└─────────────────────────────────────────────────────┘
+
+FUNCTION:
+
+  • Main bars resist bending
+  • Cover protects steel from corrosion
+  • 125mm depth can handle all loads safely
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q22: What are primary and secondary beams?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌────────────────────────────────────────────────────┐
+│ PRIMARY BEAM (300 × 450 mm)                       │
+├────────────────────────────────────────────────────┤
+│ • Carries loads directly from slab                │
+│ • Larger size                                     │
+│ • More reinforcement                              │
+│ • Higher stress                                   │
+│                                                    │
+│ SECONDARY BEAM (250 × 300 mm)                    │
+├────────────────────────────────────────────────────┤
+│ • Helps distribute loads                          │
+│ • Smaller size                                    │
+│ • Less reinforcement                              │
+│ • Supportive role                                 │
+└────────────────────────────────────────────────────┘
+
+WHY DIFFERENT SIZES?
+
+  Primary beams carry MORE load, so they need to be STRONGER and LARGER
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q23: What is beam reinforcement and why different at different points?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+Beam reinforcement varies because BENDING MOMENT is different at different points.
+
+┌────────────────────────────────────────────────┐
+│ AT SUPPORTS (ends):                            │
+│   • High bending moment                        │
+│   • MORE reinforcement needed                  │
+│                                                │
+│ AT MID-SPAN (center):                          │
+│   • Lower bending moment                       │
+│   • LESS reinforcement needed                  │
+└────────────────────────────────────────────────┘
+
+WHY?
+
+  This is EFFICIENT DESIGN - use more steel WHERE NEEDED, save material elsewhere
+
+RESULT:
+
+  ✓ Saves cost on steel
+  ✓ Saves material
+  ✓ Optimal strength distribution
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                      SECTION 6: COLUMN QUESTIONS                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q24: What are column dimensions and how were they designed?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌────────────────────────────────────┐
+│ Size:             400mm × 400mm   │
+│ (Square cross-section)            │
+│                                    │
+│ Length:           2.87m           │
+│ (floor to floor)                  │
+│                                    │
+│ Design Load:      1512 kN         │
+│ (forces from above)               │
+└────────────────────────────────────┘
+
+HOW DESIGNED?
+
+  Column was designed to carry:
+  • All loads from beams and slabs above
+  • Earthquake forces in both directions
+  • Factor of safety applied
+
+400 × 400mm provides enough strength with economical design
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q25: What percentage of steel is used in columns?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+1.2% of column cross-sectional area
+
+┌─────────────────────────────────────────────┐
+│ Steel percentage limits per NBC:            │
+│   Minimum: 1.0%                            │
+│   Maximum: 4.0%                            │
+│   Our design: 1.2% ✓ (WITHIN LIMITS)      │
+└─────────────────────────────────────────────┘
+
+COMPOSITION:
+
+  • Longitudinal bars (main) → Carry loads
+  • Lateral ties (stirrups) → Prevent buckling
+  • Together they provide strength
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q26: What are stirrups in column and their spacing?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+STIRRUPS are small horizontal bars wrapped around main longitudinal bars.
+
+FUNCTION:
+
+  • Prevent BUCKLING of main bars
+  • Hold main bars in correct position
+  • Provide confinement to concrete
+  • Improve shear strength
+
+SPACING IN OUR COLUMN:
+
+  ┌──────────────────────────────────────────┐
+  │ Normal zone:       150mm c/c             │
+  │ (middle of column)                       │
+  │                                          │
+  │ Critical zone:     100mm c/c             │
+  │ (near ends/supports)                     │
+  └──────────────────────────────────────────┘
+
+WHY DIFFERENT SPACING?
+
+  Closer spacing at ends because forces are HIGHER there
+  
+  More confinement needed where stress is maximum
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                   SECTION 7: STAIRCASE QUESTIONS                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q27: What type of staircase did you design?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+DOG-LEGGED STAIRCASE
+
+WHAT IS IT?
+
+  Two staircases going in OPPOSITE DIRECTIONS with a LANDING in the middle
+
+WHY THIS TYPE?
+
+  ✓ Saves space (compact design)
+  ✓ Common in buildings
+  ✓ Economical
+  ✓ Meets NBC requirements
+  ✓ Works well in hotels
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q28: What are the staircase dimensions?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌──────────────────────────────────────────────────┐
+│ Waist thickness:   160mm                         │
+│ (thickness of slab under steps)                 │
+│                                                  │
+│ Riser:             180mm                        │
+│ (height of each step)                          │
+│                                                  │
+│ Tread:             250mm                        │
+│ (width of each step - where you step)          │
+│                                                  │
+│ No. of steps:      8 steps per flight           │
+│                                                  │
+│ Floor height:      3302mm                       │
+│ (total height covered by stairs)               │
+└──────────────────────────────────────────────────┘
+
+CHECK: Riser + Tread = 180 + 250 = 430mm (comfortable for walking ✓)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q29: What reinforcement is provided in stairs?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌────────────────────────────────────────────────┐
+│ Main bars:                                     │
+│   Diameter:      10mm                         │
+│   Spacing:       150mm c/c                    │
+│                                                │
+│ Distribution bars:                            │
+│   Diameter:      10mm                         │
+│   Spacing:       250mm c/c                    │
+│                                                │
+│ Effective cover:  30mm                        │
+│ (protection for steel)                        │
+└────────────────────────────────────────────────┘
+
+FUNCTION:
+
+  • Prevent cracks in stairs
+  • Make stairs durable
+  • Carry stresses from foot traffic
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                 SECTION 8: PROJECT MANAGEMENT QUESTIONS                     │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q30: What is Bill of Quantities (BOQ)?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+BOQ is a DETAILED LIST of all materials needed for the project with their 
+quantities.
+
+WHAT INCLUDES?
+
+  • Concrete (m³)
+  • Steel (tons)
+  • Bricks (numbers)
+  • Sand, gravel, cement (quantities)
+  • Labor costs
+  • Other materials
+
+WHY IMPORTANT?
+
+  ✓ Calculate total project COST
+  ✓ Plan material procurement
+  ✓ Schedule construction timeline
+  ✓ Budget management
+  ✓ Bid preparation
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q31: What codes and standards did you follow?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌────────────────────────────────────────────────┐
+│ NBC 105:2020                                   │
+│ (Nepal Building Code - Loads)                 │
+│                                                │
+│ IS 456:2000                                    │
+│ (Indian Standard - RCC Design)                │
+│                                                │
+│ ETABS Software                                 │
+│ (Extended 3D Analysis tool)                   │
+└────────────────────────────────────────────────┘
+
+WHY FOLLOW CODES?
+
+  ✓ Ensure building is SAFE
+  ✓ Follow government requirements
+  ✓ Earthquake-resistant design
+  ✓ Consistent quality
+  ✓ Legal compliance
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q32: What is ETABS and why did you use it?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+ETABS = Extended 3D Analysis of Building Systems
+
+WHAT IS IT?
+
+  Professional structural analysis software
+
+WHAT CAN IT DO?
+
+  ✓ Model the ENTIRE BUILDING in 3D
+  ✓ Calculate forces and moments
+  ✓ Check member stresses
+  ✓ Perform dynamic analysis
+  ✓ Check earthquake response
+  ✓ Generate detailed reports
+
+WHY USE IT?
+
+  ✓ More ACCURATE than manual calculations
+  ✓ Handles complex geometry
+  ✓ Quick results
+  ✓ Industry standard
+  ✓ Professional approach
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q33: How did you verify your design?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+VERIFICATION PROCESS:
+
+  1. Manual Calculations ←→ ETABS Results
+  
+     Compared both methods
+  
+  2. Results Comparison
+  
+     Base Shear (Manual):  2921.668 kN
+     Base Shear (ETABS):   2846.22 kN
+     Difference:           < 3% ✓
+  
+  3. Checked all IRC Clauses
+  
+     Verified against NBC requirements
+  
+  4. Stress Verification
+  
+     All member stresses within safe limits ✓
+
+CONCLUSION: If results are within 5%, design is CORRECT ✓
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q34: What are the main assumptions in your design?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌────────────────────────────────────────────────┐
+│ Soil bearing capacity:   200 kN/m²            │
+│ Concrete grade:          M25                  │
+│ Steel grade:             Fe500                │
+│ Earthquake zone:         Medium (per NBC)     │
+│ Building location:       Sloped ground        │
+│ Load combinations:       As per NBC 105       │
+│ Building occupancy:      Hotel                │
+└────────────────────────────────────────────────┘
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    SECTION 9: DIFFICULT VIVA QUESTIONS                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q35: Why did you choose RCC instead of steel or brick?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+RCC is BEST FOR NEPAL because:
+
+  ✓ Can RESIST EARTHQUAKES well
+    (Concrete = compression strength, Steel = tension strength)
+  
+  ✓ DURABLE in rainy climate
+    (Concrete doesn't rust like steel)
+  
+  ✓ CHEAPER than steel
+    (Economical for Nepal)
+  
+  ✓ Can be shaped EASILY
+    (Mold into any shape)
+  
+  ✓ PERFECT COMBINATION
+    Mix of concrete (weak in tension) + steel (strong in tension)
+    = Strong in both compression AND tension
+
+RESULT: RCC = Best all-around choice for earthquake-prone Nepal ✓
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q36: What happens if footing depth is less than designed?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+CONSEQUENCES OF SHALLOW FOOTING:
+
+  ✗ Building will SINK into soil
+  ✗ DIFFERENTIAL SETTLEMENT (uneven sinking)
+     - One part sinks more than another
+  ✗ CRACKS appear in walls and beams
+  ✗ STRUCTURAL FAILURE
+  ✗ Building becomes UNSAFE
+  ✗ Cannot resist earthquakes
+
+THAT'S WHY we calculate MINIMUM REQUIRED DEPTH!
+
+Our depth (675-800mm) ensures the building sits on STRONG soil layers below.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q37: Can you reduce the size of shear walls to save cost?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+NO, ABSOLUTELY NOT!
+
+REASONS:
+
+  ✗ Shear walls MUST RESIST EARTHQUAKE FORCES
+  ✗ If smaller → Cannot hold the building
+  ✗ Building will COLLAPSE in earthquakes
+  ✗ NBC 105:2020 has MINIMUM REQUIREMENTS
+  ✗ SAFETY comes BEFORE COST
+
+SIMPLE LOGIC:
+
+  Save money → Reduce shear walls
+  ↓
+  Building collapses in earthquake
+  ↓
+  Lives lost
+  ↓
+  NOT ACCEPTABLE!
+
+CONCLUSION: We designed according to NBC standards, not cost optimization.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q38: How does your design perform in a major earthquake?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+Our building is designed for DIFFERENT EARTHQUAKE INTENSITIES:
+
+┌──────────────────────────────────────────────────────┐
+│ MODERATE EARTHQUAKES:                                │
+│   ✓ NO damage to building                           │
+│   ✓ Building performs normally                      │
+│                                                      │
+│ MAJOR EARTHQUAKES:                                   │
+│   ✓ Some small cracks in non-structural walls      │
+│   ✓ Building sways but doesn't collapse            │
+│   ✓ Personnel can evacuate safely                  │
+│   ✓ No loss of life                                │
+│                                                      │
+│ EXTREME EARTHQUAKES:                                 │
+│   ✓ Controlled damage                              │
+│   ✓ Structure remains standing                     │
+│   ✓ No catastrophic collapse                       │
+└──────────────────────────────────────────────────────┘
+
+WHY?
+
+  ✓ Shear walls + Dual system = Good performance
+  ✓ Base shear capacity > Expected earthquake force
+  ✓ Designed according to NBC 105:2020
+  ✓ Multiple load paths for redundancy
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q39: What is the difference between Dead Load and Live Load?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+┌──────────────────────────────────────────────────────┐
+│ DEAD LOAD (DL):                                      │
+│   • Permanent weight of structure                   │
+│   • Concrete, steel, walls, beams                   │
+│   • DOESN'T CHANGE over time                        │
+│   • Always present                                  │
+│   • Example: 10 kN/m² (constant)                    │
+│                                                      │
+│ LIVE LOAD (LL):                                      │
+│   • Temporary weight on structure                   │
+│   • People, furniture, equipment                    │
+│   • CHANGES with occupancy                          │
+│   • May or may not be present                       │
+│   • Example: 4 kN/m² (for hotels)                   │
+└──────────────────────────────────────────────────────┘
+
+FOR HOTEL:
+
+  DL = 5 kN/m² (structural + dead weight)
+  LL = 4 kN/m² (occupants + furniture)
+
+WHICH IS MORE?
+
+  Design uses: 1.2 DL + 1.5 LL
+  = 1.2(5) + 1.5(4) = 6 + 6 = 12 kN/m²
+  
+  This means LL becomes MORE CRITICAL → More loading
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q40: If building is on slope, how does it affect design?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANSWER:
+
+EFFECTS OF SLOPED GROUND:
+
+  ✗ Different floor elevations
+  ✗ Makes structure IRREGULAR
+  ✗ Creates UNEQUAL STRESSES in columns
+  ✗ Some columns get more load than others
+  ✗ Risk of tipping
+
+HOW WE HANDLED IT:
+
+  ✓ Used DUAL SYSTEM (better for irregular buildings)
+  ✓ Provided MORE SHEAR WALLS for stability
+  ✓ Careful foundation design for each location
+  ✓ Different footing depths at different elevations
+  ✓ Verified stability checks
+
+RESULT: Sloped ground handled safely with proper design ✓
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                         END OF VIVA QUESTION BANK
+═══════════════════════════════════════════════════════════════════════════════
+
+QUICK MEMORY CHECKLIST:
+
+✓ Bearing capacity: 200 kN/m²
+✓ Footing depth: 675-800mm (Mat), 200-250mm (Isolated)
+✓ Shear wall thickness: 300mm
+✓ Concrete grade: M25
+✓ Steel grade: Fe500
+✓ Column size: 400×400mm
+✓ Building height: 26.416m
+✓ Building floors: 6 + Roof
+✓ Building type: Hotel (Dual System)
+
+KEY CONCEPTS:
+
+Footing + Shear Wall = Earthquake Safe Building ✓
+Dual System = Frames for normal loads + Shear walls for earthquakes ✓
+NBC 105:2020 = Standards we followed ✓
+
+GOOD LUCK FOR YOUR VIVA! 🎯
